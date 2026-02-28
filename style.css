@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a5a 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    padding: 40px 60px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.status {
+    font-size: 18px;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+.status.work {
+    color: #ff6b6b;
+}
+
+.status.break {
+    color: #4ecdc4;
+}
+
+.timer {
+    font-size: 72px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 30px;
+    font-variant-numeric: tabular-nums;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 12px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+#startBtn {
+    background: #ff6b6b;
+    color: white;
+}
+
+#startBtn:hover {
+    background: #ee5a5a;
+}
+
+#pauseBtn {
+    background: #ffd93d;
+    color: #333;
+}
+
+#pauseBtn:hover {
+    background: #f5cd1f;
+}
+
+button:nth-child(3) {
+    background: #6c757d;
+    color: white;
+}
+
+button:nth-child(3):hover {
+    background: #5a6268;
+}
+
+.cycles {
+    color: #888;
+    font-size: 14px;
+}
+
+.cycles strong {
+    color: #ff6b6b;
+    font-size: 18px;
+}
+
+/* 休息模式背景 */
+body.break-mode {
+    background: linear-gradient(135deg, #4ecdc4 0%, #44a08d 100%);
+}
+
+body.break-mode #startBtn {
+    background: #4ecdc4;
+}
+
+body.break-mode #startBtn:hover {
+    background: #44a08d;
+}
+
+body.break-mode .cycles strong {
+    color: #4ecdc4;
+}
